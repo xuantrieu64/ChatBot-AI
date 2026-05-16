@@ -1,18 +1,30 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Dependency directories (QUAN TRỌNG: Chặn node_modules ở cả frontend và backend)
+**/node_modules/
+**/jspm_packages/
 
-# Other files and folders
-.settings/
+# Build outputs (Chặn các thư mục sinh ra khi build dự án)
+**/build/
+**/dist/
+**/.next/
+**/out/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Environment variables (BẢO MẬT: Chặn tuyệt đối các file chứa key, mật khẩu)
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+**/.env.*.local
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Logs (File ghi nhật ký lỗi hệ thống)
+**/logs
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# Editor & System files (Dọn rác của VS Code và Hệ điều hành)
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
